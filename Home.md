@@ -1,4 +1,4 @@
-Welcome to the juneau wiki!
+Welcome to the Apache Juneau Wiki!
 
 * [Homepage](https://juneau.apache.org/)
 * [Javadocs](https://juneau.apache.org/site/apidocs-9.0-B1/index.html)
