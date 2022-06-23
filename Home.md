@@ -1,16 +1,10 @@
 Welcome to the juneau wiki!
 
-## Links:
 * [Homepage](https://juneau.apache.org/)
 * [Javadocs](https://juneau.apache.org/site/apidocs-9.0-B1/index.html)
 * [Documentation](https://juneau.apache.org/site/apidocs-9.0-B1/overview-summary.html#overview.description)
-* [Jenkins](https://ci-builds.apache.org/job/Juneau/job/Juneau-Java-1.8/)
-* [Confluence](https://cwiki.apache.org/confluence/display/JUNEAU)
-* [Confluence blog](https://cwiki.apache.org/confluence/pages/viewrecentblogposts.action?key=JUNEAU)
-* [Twitter](https://twitter.com/ApacheJuneau)
-* [Slack](https://the-asf.slack.com/messages/C4RHGMTC2)
-* [Apache mailing lists](http://apache.org/foundation/mailinglists.html)
-* [Pony Mail](https://lists.apache.org/list.html?dev@juneau.apache.org)
+
+***
 
 ## How-to Articles:
 * [Becoming a contributor](https://github.com/apache/juneau/wiki/Becoming-a-contributor)
@@ -22,6 +16,15 @@ Welcome to the juneau wiki!
 * [Using the code formatting stylesheet](https://cwiki.apache.org/confluence/display/JUNEAU/Using+the+code+formatting+stylesheet)
 * [Adding content to the overview-summary.html file](https://cwiki.apache.org/confluence/display/JUNEAU/Adding+content+to+the+overview-summary.html+file)
 * [Development wish list](https://cwiki.apache.org/confluence/display/JUNEAU/Development+wish+list)
+
+## Developer Links:
+* [Jenkins](https://ci-builds.apache.org/job/Juneau/job/Juneau-Java-1.8/)
+* [Confluence](https://cwiki.apache.org/confluence/display/JUNEAU)
+* [Confluence blog](https://cwiki.apache.org/confluence/pages/viewrecentblogposts.action?key=JUNEAU)
+* [Twitter](https://twitter.com/ApacheJuneau)
+* [Slack](https://the-asf.slack.com/messages/C4RHGMTC2)
+* [Apache mailing lists](http://apache.org/foundation/mailinglists.html)
+* [Pony Mail](https://lists.apache.org/list.html?dev@juneau.apache.org)
 
 ## Current Members:
 Name, Role, User ID
