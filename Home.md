@@ -11,6 +11,7 @@ Welcome to the juneau wiki!
 * [Pony Mail](https://lists.apache.org/list.html?dev@juneau.apache.org)
 
 ## How-to Articles:
+* [Becoming a contributor](https://github.com/apache/juneau/wiki/Becoming-a-contributor)
 * [How non-committers can contribute code](https://cwiki.apache.org/confluence/display/JUNEAU/Contributing+for+Non-committers)
 * [Setting up your Eclipse workspace](https://cwiki.apache.org/confluence/display/JUNEAU/Setting+up+your+Eclipse+workspace)
 * [Coding guidelines](https://cwiki.apache.org/confluence/display/JUNEAU/Coding+guidelines)
