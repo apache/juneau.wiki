@@ -25,6 +25,8 @@ Welcome to the Apache Juneau Wiki!
 * [Slack](https://the-asf.slack.com/messages/C4RHGMTC2)
 * [Apache mailing lists](http://apache.org/foundation/mailinglists.html)
 * [Pony Mail](https://lists.apache.org/list.html?dev@juneau.apache.org)
+* [Blog](https://cwiki.apache.org/confluence/pages/viewrecentblogposts.action?key=JUNEAU)
+* [Articles](https://todo)
 
 ## Current Members:
 Name, Role, User ID
