@@ -1,0 +1,3 @@
+* [11-12-18 - Serializing and deserializing POJOs in to many formats using Apache Juneau (Shalitha Suranga)](https://medium.com/@shalithasuranga/serializing-and-deserializing-pojos-in-to-many-formats-using-apache-juneau-6b68d97aee6c)
+* [12-15-18 - Construct HTML fragments Atom feeds Swagger documents using Apache Juneau (Ayeshmantha Perera)](https://medium.com/@ayeshmanthaperera/construct-html-fragments-as-java-objects-using-apache-juneau-aeb9a9c5c2ca)
+* [10-21-19 - Pet Store with Apache Juneau Part 1 (Karina Robledo)](https://dev.to/robledokari/pet-store-with-apache-juneau-part-1-5cgm)
