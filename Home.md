@@ -1,9 +1,9 @@
 Welcome to the Apache Juneau Wiki!
 
 * [Homepage](https://juneau.apache.org/)
-* [Javadocs](https://juneau.apache.org/site/apidocs-9.0-B1/index.html)
-* [Documentation](https://juneau.apache.org/site/apidocs-9.0-B1/overview-summary.html#overview.description)
-* [Release Notes](https://juneau.apache.org/site/apidocs-9.0-B1/overview-summary.html#ReleaseNotes)
+* [Javadocs](https://juneau.apache.org/site/apidocs-9.0.0/index.html)
+* [Documentation](https://juneau.apache.org/site/apidocs-9.0.0/overview-summary.html#overview.description)
+* [Release Notes](https://juneau.apache.org/site/apidocs-9.0.0/overview-summary.html#ReleaseNotes)
 
 ***
 
