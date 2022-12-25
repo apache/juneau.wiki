@@ -4,7 +4,7 @@ To become a contributor, we recommend joining and contributing code changes thro
 
 * Download and print the Apache Contributor License Agreement from the [New committers guide](http://www.apache.org/dev/new-committers-guide.html).
 * Sign and fax (or email) the CLA to Apache.
-* Wait for your name to appear on the list of received CLAs. Once that's done, let us know and we can apply to Apache Infrastructure to have your account created. We'll need the following information: Full name, preferred email address, preferred unix account name.
+* Wait for your name to appear on the list of received CLAs. Once that's done, let us know and we can apply to Apache Infrastructure to have your [account created](https://www.apache.org/dev/pmc.html#newcommitter). We'll need the following information: Full name, preferred email address, preferred unix account name.
 * Read the [New committers guide](http://www.apache.org/dev/new-committers-guide.html).
 * More information for new committers can be found in the [Committers information](http://www.apache.org/dev/committers.html) doc.
 
