@@ -43,5 +43,7 @@ Name, Role, User ID
 * Shalitha Suranga, PMC / Committer, shalithasuranga
 * Jochen Wiedmann, PMC / Committer, jochen
 * Marcelo Vieira, PMC / Committer, marcelosouzav
+* Gary Gregory, PMC / Committer, ggregory
+
 
 
